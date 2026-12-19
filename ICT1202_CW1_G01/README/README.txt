@@ -2,7 +2,7 @@ README — ICT 1202 Coursework One
 Group Number      : G01
 Case and Version  : Case 1, Version A (Boda-boda Fare Calculator)
 Client            : Okello (Stage Chairperson)
-GitHub Repository : 
+GitHub Repository : https://github.com/Kikomekojunior/ICT1202-CW1-G01.git
 Final Commit ID   : 
 
 GROUP MEMBERS & ROLES
@@ -15,7 +15,7 @@ GROUP MEMBERS & ROLES
 - Coder 1                     : NANYONJO PRISCLLIAH | VU-BCS-2607-1673-DAY
 - Coder 2                     : KIKOMEKO JUNIOR JUMA | VU-BSF-2607-4353-DAY
 - Flowchart Designer 2                    : | 
-- Tester & Documenter         : <Name> | <Reg No.>
+- Tester & Documenter         : OJILONG JOHN ISAAC | VU-DIT-2607-1021-DAY
 1. PROBLEM SUMMARY 
 Calculates the total fare in whole Uganda shillings (UGX) for a
 boda-boda trip based on distance bands and an optional night
@@ -39,17 +39,12 @@ CLIENT EXTENSIONS ADDED
 
 OWN EXTENSIONS
  - Receipt Reference Number: Prints a formatted trip reference
-
     (NLM-G01-<distance><hour>, e.g. NLM-G01-1621) on every valid
-
     fare slip so the stage chairperson can log and verify trips.
-
+    
   - Tariff & Band Label Summary: Displays the active distance band
-
     (Short 1-5 km, Medium 6-15 km, or Long 16-50 km) and tariff
-
     period (Day Tariff 06:00-20:59 or Night Tariff 21:00-05:59) on
-
     the slip for passenger clarity.
 HOW TO COMPILE AND RUN (GCC)
 1. Compile:
