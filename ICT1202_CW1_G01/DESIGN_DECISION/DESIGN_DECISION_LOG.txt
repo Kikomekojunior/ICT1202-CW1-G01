@@ -32,3 +32,20 @@ In C, switch only matches discrete integer/character constants and cannot evalua
    - Chosen: #define preprocessor constants at the top of the code
    - Considered: Hard-coding numeric rates directly inside the if/else expressions.
    - Reason: Centralizes all rates and limits from the Test-Data Sheet so updates require changing a single line without risking logic errors.
+
+7. Testing Method for the Test-Data Sheet
+   - Chosen: Running every row 0 to 9 manually, typing the sheet inputs in
+     order, and comparing every expected value on the fare slip one by one.
+   - Considered: Writing an automated script to diff the program output
+     against the sheet.
+   - Reason: There are only 10 rows and a few values per row, so manual
+     comparison is faster, and it also catches slip-formatting problems
+     (labels not lined up) that a plain diff would miss.
+
+8. Evidence Saved for Each Test Row
+   - Chosen: One screenshot per row saved as row0.png to row9.png, plus
+     each member's personal row as row<N>_<Name>.png.
+   - Considered: Saving one combined screenshot of all rows.
+   - Reason: The brief requires one screenshot per row and a named personal
+     row screenshot for each member. Separate files make it easy to check
+     that every row and every member has evidence and match the sheet.
