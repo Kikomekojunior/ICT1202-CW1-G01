@@ -1,9 +1,11 @@
+Repository: https://github.com/Kikomekojunior/ICT1202-CW1-G01
+Final tag: cw1-final
+Commit ID:TO BE FILLED BY JEJE
+
 README — ICT 1202 Coursework One
 Group Number      : G01
 Case and Version  : Case 1, Version A (Boda-boda Fare Calculator)
 Client            : Okello (Stage Chairperson)
-GitHub Repository : https://github.com/Kikomekojunior/ICT1202-CW1-G01.git
-Final Commit ID   : 
 
 GROUP MEMBERS & ROLES
 - Group Leader / Repo Manager : KIKOMEKO JUNIOR JUMA | VU-BSF-2607-4353-DAY
