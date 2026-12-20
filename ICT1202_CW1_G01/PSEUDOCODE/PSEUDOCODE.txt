@@ -30,3 +30,28 @@ START
   OUTPUT "Rejected: Hour of the trip (24-hour clock) must be a whole number from 0 to 23. No slip is printed."
   END
 ENDIF 
+
+IF distance <= SHORT MAX_KM THEN
+   distanceFare = SHORT_FARE
+ELSE IF distance <= MEDIUM_MAX_KM THEN
+  distanceFare = MEDIUM_FARE 
+ELSE
+  distanceFare = LONG_FARE
+END IF
+
+IF hour >= NIGHT_START_HOUR_OR hour <=
+NIGHT_END_HOUR_THEN
+  nightSurcharge = NIGHT_SURCHARGE
+ELSE
+  nightSurcharge = 0
+END IF
+
+totalFare = distanceFare + nightSurcharge
+
+OUTPUT "Distance fare: UGX", distanceFare
+OUTPUT "Night surcharge: UGX", nightSurcharge
+OUTPUT "Total fare: UGX", totalFare
+END
+
+  
+   
