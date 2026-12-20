@@ -1,0 +1,22 @@
+Name: OJILONG JOHN ISAAC
+Reg. number: VU-DIT-2607-1021-DAY
+Role: Tester and Documenter
+What I produced:
+- Test screenshots for rows 0 to 9 (Test Screenshots/row0.png to row9.png)
+- Personal test row 1 screenshot (Test Screenshots/row1_OJILONG.png)
+- README header fix to the required format (repo link, final tag, commit ID)
+- Testing and evidence decisions 7 and 8 in DESIGN_DECISIONS
+My main commits (short commit IDs):
+278c4f6 Add test screenshot for row 0 (short band daytime)
+8a79e46 Add test screenshot for row 1 (medium band bottom)
+263fb8a Add test screenshot for row 2 (medium band top, last day hour)
+5551eeb Add test screenshot for row 3 (long band bottom, first night hour)
+bfe8d7d Add test screenshot for row 4 (shortest trip, last night hour)
+ea9648d Add test screenshot for row 5 (longest trip, first day hour)
+5fa7f40 Add test screenshot for row 6 (medium band at night)
+e15ae9d Add test screenshot for row 7 (midnight counts as night)
+4235ec1 Add test screenshot for row 8 (reject distance below 1 km)
+8908fc8 Add test screenshot for row 9 (reject hour above 23)
+17c70bd Add personal test row 1 screenshot for OJILONG
+c1a8bdd Fix README header format (repo link, final tag, commit ID placeholder)
+257d831 Add testing and evidence design decisions
