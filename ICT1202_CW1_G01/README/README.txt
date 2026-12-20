@@ -14,7 +14,7 @@ GROUP MEMBERS & ROLES
 - Coder 1                     : NANYONJO PRISCLLIAH | VU-BCS-2607-1673-DAY
 - Coder 2                     : KIKOMEKO JUNIOR JUMA | VU-BSF-2607-4353-DAY
 - Flowchart Designer 2                    : | 
-- Tester & Documenter         : OJILONG JOHN ISAAC | VU-DIT-2607-1021-DAY
+- Tester      : OJILONG JOHN ISAAC | VU-DIT-2607-1021-DAY
 1. PROBLEM SUMMARY 
 Calculates the total fare in whole Uganda shillings (UGX) for a
 boda-boda trip based on distance bands and an optional night
@@ -31,10 +31,6 @@ Rates and Limits (stored as named constants):
 
 Invalid input (non-numeric or out of range) is rejected with an
 error message naming the invalid input, and no fare slip is printed.
-
-CLIENT EXTENSIONS ADDED
-1. Heavy Luggage Fee (UGX 1,000 flat fee when passenger carries heavy cargo).
-2. Return / Round-Trip Discount (10% discount on the trip subtotal).
 
 OWN EXTENSIONS
  - Receipt Reference Number: Prints a formatted trip reference
