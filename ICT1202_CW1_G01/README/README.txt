@@ -9,8 +9,7 @@ GROUP MEMBERS & ROLES
 - Group Leader / Repo Manager : KIKOMEKO JUNIOR JUMA | VU-BSF-2607-4353-DAY
 - Problem Analyst             : ASIIMWE EDMOND | VU-BCD-2607-4907-DAY
 - Pseudocode Writer  1         : SEMBATYA IBRAHIM KIGONGO | VU-BSF-2607-0057-DAY
-- Pseudocode Writer 2
-
+- Pseudocode Writer  2        : NSUNGWA RACHEAL | VU-BIT-2607-2897-DAY
 - Flowchart Designer 1         : NABAGALA LYNETTE | VU-BCS-2607-3297-DAY
 - Coder 1                     : NANYONJO PRISCLLIAH | VU-BCS-2607-1673-DAY
 - Coder 2                     : KIKOMEKO JUNIOR JUMA | VU-BSF-2607-4353-DAY
