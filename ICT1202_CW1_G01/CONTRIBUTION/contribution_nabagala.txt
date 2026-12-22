@@ -1,0 +1,10 @@
+Name: NABAGALA LYNETTE
+Reg. number: VU-BCS-2607-3297-DAY
+Role: Flowchart Designer 1
+What I produced:
+- Project file uploads to the repository
+- Update to README/README.txt
+My main commits (short commit IDs):
+ed46341 Add files via upload
+a715300 Update README.txt
+4ecc202 Add files via upload
