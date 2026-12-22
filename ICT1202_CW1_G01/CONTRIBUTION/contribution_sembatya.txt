@@ -1,0 +1,14 @@
+Name: SEMBATYA IBRAHIM KIGONGO
+Reg. number: VU-BSF-2607-0057-DAY
+Role: Pseudocode Writer 1
+What I produced:
+- Title formatting, header output, and removal of introductory print statements
+- Refactored boda-boda fare calculation pseudocode and fixed formatting in PSEUDOCODE/PSEUDOCODE.txt
+- Supporting project file uploads
+My main commits (short commit IDs):
+deb9136 Fix formatting of BODA-BODA STAGE FARE CALCULATOR title
+f0899bb Remove introductory print statements
+50adf79 Add header output for fare calculator
+9708d6c Refactor Boda-boda fare calculation pseudocode
+601b614 Add files via upload
+9a778c7 Fix formatting issues in PSEUDOCODE.txt
