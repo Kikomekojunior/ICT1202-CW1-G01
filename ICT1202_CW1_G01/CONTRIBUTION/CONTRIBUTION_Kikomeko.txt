@@ -1,0 +1,26 @@
+Name: KIKOMEKO JUNIOR JUMA
+Reg. number: VU-BSF-2607-4353-DAY
+Role: Group Leader / Repo Manager and Coder 2
+What I produced:
+- Created and configured the public GitHub repository (ICT1202-CW1-G01), invited all group members as collaborators, and tagged the final commit (cw1-final).
+- Wrote and committed the C source code with Nanyonjo Priscillah implementing Case 1, Version A rules with named constants, input validation, distance bands, night surcharge logic (21:00-05:59), Receipt Reference Number, and Tariff & Band Label Summary.
+- Boda-boda fare calculation implementation (coursework.c)
+- Repository setup, file uploads, and cleanup (removing outdated coursework.c, coursework.exe, and .vscode directory)
+- README.txt updates covering problem summary, own extensions, repository link, member information, and roles
+- Additional upload to Test Screenshots/ (22 December 2026)
+My main commits (short commit IDs):
+33096b0 Coursework1
+f59ac21 coursework1
+63d5913 coursework1
+8306b2a coursework
+496be41 coursework
+97e5ed2 Delete .vscode directory
+92ec45c Delete coursework.exe
+eba27f4 Delete coursework.c
+2fb8166 Add files via upload
+22778c5 Enhance README with problem summary and extensions
+71894b4 Implement fare calculation for boda-boda service
+468a6c4 Revise README with repository link and member updates
+9360f2d Revise README with updated team information
+e7300ce Update README with project details and roles
+0916259 Add files via upload
