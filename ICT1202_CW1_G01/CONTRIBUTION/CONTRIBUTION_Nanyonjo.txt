@@ -1,0 +1,18 @@
+Name: NANYONJO PRISCLLIAH
+Reg. number: VU-BCS-2607-1673-DAY
+Role: Coder 1
+What I produced:
+-Declared all required rates and limits as named constants (distance band limits, short/medium/long fares, 24-hour clock bounds, night hours and night surcharge) along with the trip variables and label pointers.
+- Implemented the distance input prompt and input validation check (rejecting non-numeric or out-of-range values outside 1 to 50 km with a clear error message and exiting without printing a slip).
+- Initial coursework coding and iterative debugging
+- Folder cleanup (removed ICT1202_CW1_G01/FLOWCHART/editt.txt and ICT1202_CW1_G01/CONTRIBUTION/editt.txt)
+- Final update commit on 20 December 2026
+My main commits (short commit IDs):
+93db08c coursework
+04aaddc debegging
+ee163f4 debegging
+fea17f4 debegging
+e5aa3e0 code
+514a0a1 Delete ICT1202_CW1_G01/FLOWCHART/editt.txt
+7208e49 Priscillah
+8cb557b Delete ICT1202_CW1_G01/CONTRIBUTION/editt.txt
