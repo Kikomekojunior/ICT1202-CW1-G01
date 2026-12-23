@@ -1,0 +1,17 @@
+Name: ASIIMWE EDMOND
+Reg. number: VU-BCD-2607-4907-DAY
+Role: PROBLEM SOLVER
+What I produced:
+- Title formatting, header output, and removal of introductory print statements
+-Declared all required rates and limits as named constants (distance band limits, short/medium/long fares, 24-hour clock bounds, night hours and night surcharge) along with the trip variables and label pointers.
+- Implemented the distance input prompt and input validation check (rejecting non-numeric or out-of-range values outside 1 to 50 km with a clear error message and exiting without printing a slip).
+- Initial coursework coding and iterative debugging
+- Refactored boda-boda fare calculation pseudocode and fixed formatting in PSEUDOCODE/PSEUDOCODE.txt
+- Supporting project file uploads
+My main commits (short commit IDs):
+deb9136 Fix formatting of BODA-BODA STAGE FARE CALCULATOR title
+f0899bb Remove introductory print statements
+50adf79 Add header output for fare calculator
+9708d6c Refactor Boda-boda fare calculation pseudocode
+601b614 Add files via upload
+9a778c7 Fix formatting issues in PSEUDOCODE.txt
