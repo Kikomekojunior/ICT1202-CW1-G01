@@ -1,0 +1,40 @@
+IPO TABLE — Boda-boda Fare Calculator (Case 1, Version A)
+Client: Nakasero Lower Market Boda Stage | Group: G01 (Day Cohort)
+====================================================================
+
+INPUT
+-----
+1. distance   : Trip distance in km (whole number, 1 to 50)
+2. hour       : Hour of the trip on a 24-hour clock (whole number, 0 to 23)
+3. hasLuggage : Heavy luggage option (1 = Yes, 0 = No) [Extension]
+4. isReturn   : Return/round-trip option (1 = Yes, 0 = No) [Extension]
+
+PROCESS
+-------
+1. Validate all inputs:
+   - distance must be numeric and 1 <= distance <= 50
+   - hour must be numeric and 0 <= hour <= 23
+   - hasLuggage must be 0 or 1
+   - isReturn must be 0 or 1
+   - Reject with an error naming the invalid field and stop (no slip).
+2. Calculate distance fare and band label:
+   - 1 to 5 km   -> UGX 3,000  ("Short (1-5 km)")
+   - 6 to 15 km  -> UGX 6,000  ("Medium (6-15 km)")
+   - 16 to 50 km -> UGX 10,000 ("Long (16-50 km)")
+3. Calculate night surcharge and tariff period:
+   - Hours 21-23 or 0-5 -> UGX 1,000 ("Night Tariff (21:00-05:59)")
+   - Hours 6-20         -> UGX 0     ("Day Tariff (06:00-20:59)")
+4. Calculate extensions and total fare:
+   - If hasLuggage == 1, luggageCharge = 1000; else 0
+   - subtotal = distanceFare + nightSurcharge + luggageCharge
+   - If isReturn == 1, returnDiscount = (int)(subtotal * 0.10); else 0
+   - totalFare = subtotal - returnDiscount
+5. Format Receipt Reference as NLM-G01-<distance><hour> (two digits each).
+
+OUTPUT
+------
+- If invalid: Rejection message naming the invalid input; no slip printed.
+- If valid:   Itemized Fare Slip showing Receipt Ref, Stage, Distance,
+              Distance band, Hour of trip, Tariff period, Distance fare,
+              Night surcharge, Heavy luggage fee, Return discount, and
+              Total fare (all amounts in whole UGX).
