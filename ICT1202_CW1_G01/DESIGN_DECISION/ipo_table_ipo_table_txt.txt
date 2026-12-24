@@ -1,16 +1,13 @@
 IPO TABLE — Boda-boda Fare Calculator (Case 1, Version A)
 Client: Nakasero Lower Market Boda Stage | Group: G01 (Day Cohort)
-====================================================================
 
 INPUT
------
 1. distance   : Trip distance in km (whole number, 1 to 50)
 2. hour       : Hour of the trip on a 24-hour clock (whole number, 0 to 23)
 3. hasLuggage : Heavy luggage option (1 = Yes, 0 = No) [Extension]
 4. isReturn   : Return/round-trip option (1 = Yes, 0 = No) [Extension]
 
 PROCESS
--------
 1. Validate all inputs:
    - distance must be numeric and 1 <= distance <= 50
    - hour must be numeric and 0 <= hour <= 23
@@ -32,7 +29,6 @@ PROCESS
 5. Format Receipt Reference as NLM-G01-<distance><hour> (two digits each).
 
 OUTPUT
-------
 - If invalid: Rejection message naming the invalid input; no slip printed.
 - If valid:   Itemized Fare Slip showing Receipt Ref, Stage, Distance,
               Distance band, Hour of trip, Tariff period, Distance fare,
