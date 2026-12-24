@@ -1,0 +1,11 @@
+Name: NSUNGWA RACHEAL
+Reg. number: VU-BIT-2607-2897-DAY
+Role: Pseudocode Writer 2
+What I produced:
+- Repository folder structure and starter files setup
+- Update to PSEUDOCODE/PSEUDOCODE.txt
+- Test screenshot (Test Screenshots/IMG-20261224-WA0021.jpg)
+My main commits (short commit IDs):
+b5f942a setup folders and starter files
+43c3038 Update PSEUDOCODE.txt
+738c0e6 Add files via upload
