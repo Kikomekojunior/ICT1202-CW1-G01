@@ -15,7 +15,7 @@ GROUP MEMBERS & ROLES
 - Flowchart Designer 1         : NABAGALA LYNETTE | VU-BCS-2607-3297-DAY
 - Coder 1                     : NANYONJO PRISCLLIAH | VU-BCS-2607-1673-DAY
 - Coder 2                     : KIKOMEKO JUNIOR JUMA | VU-BSF-2607-4353-DAY
-- Flowchart Designer 2                    : | 
+- Design Decision       :AMBASIZE SHIBAH | VU-BBC-2607-2620-DAY
 - Tester      : OJILONG JOHN ISAAC | VU-DIT-2607-1021-DAY
 1. PROBLEM SUMMARY 
 Calculates the total fare in whole Uganda shillings (UGX) for a
