@@ -1,0 +1,31 @@
+ICT 1202 - GROUP 1 - DESIGN DECISION LOG
+Case 1: Boda-boda Fare Calculator, Version A
+
+1. Distance type
+We chose int rather than double because the official sheet requires whole kilometres from 1 to 50.
+
+2. Money type
+We chose int rather than float because all fares are whole Uganda shillings and integer arithmetic avoids rounding.
+
+3. Distance-band decisions
+We chose if/else-if/else rather than unrelated if statements because the three bands are mutually exclusive and exactly one fare must apply.
+
+4. Night-time decision
+We chose hour >= 21 || hour <= 5. The official rows identify 20 as the last day hour, 21 as the first night hour, 5 as the last night hour, 6 as the first day hour, and midnight as night. OR is needed because night crosses midnight.
+
+5. Named constants
+We chose #define constants instead of repeating numeric literals so that official rates are clear and consistently used.
+
+6. Input validation
+We validate distance 1-50 and hour 0-23 before calculating. This follows the official rejection rows and prevents invalid slips.
+
+7. Itemised receipt
+We display the distance band, base fare, surcharge and total rather than only the total so the passenger can understand the charge.
+
+OFFICIAL RATES
+Short 1-5 km: UGX 3,000
+Medium 6-15 km: UGX 6,000
+Long 16-50 km: UGX 10,000
+Night surcharge: UGX 1,000
+Night: 21:00 through 05:59 inclusive; midnight is night.
+Day: 06:00 through 20:59.
